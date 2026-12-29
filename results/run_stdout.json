@@ -1,0 +1,142 @@
+{
+  "split_counts": {
+    "train": 126,
+    "calibration": 42,
+    "test": 42
+  },
+  "selected_model": "forest",
+  "model_selection_calibration_accuracy": {
+    "logistic": 0.8571428571428571,
+    "forest": 0.8809523809523809
+  },
+  "test_models": {
+    "centroid": {
+      "correct": 40,
+      "n": 42,
+      "accuracy": 0.9523809523809523,
+      "wilson_95_iid_assumption": [
+        0.8421014760304114,
+        0.9868424750910944
+      ],
+      "balanced_accuracy": 0.9523809523809524,
+      "macro_f1": 0.9521367521367522,
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          2,
+          0,
+          12
+        ]
+      ]
+    },
+    "logistic": {
+      "correct": 41,
+      "n": 42,
+      "accuracy": 0.9761904761904762,
+      "wilson_95_iid_assumption": [
+        0.8767879842623334,
+        0.9957845958655673
+      ],
+      "balanced_accuracy": 0.9761904761904763,
+      "macro_f1": 0.9761600681140911,
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          1,
+          0,
+          13
+        ]
+      ]
+    },
+    "forest": {
+      "correct": 39,
+      "n": 42,
+      "accuracy": 0.9285714285714286,
+      "wilson_95_iid_assumption": [
+        0.8099057319884169,
+        0.9754095901266941
+      ],
+      "balanced_accuracy": 0.9285714285714285,
+      "macro_f1": 0.9284802043422733,
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          2
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          1,
+          0,
+          13
+        ]
+      ]
+    }
+  },
+  "stress": {
+    "original": {
+      "n": 42,
+      "accepted": 42,
+      "review": 0,
+      "coverage": 1.0,
+      "correct_accepted": 39,
+      "wrong_accepted": 3,
+      "accepted_accuracy": 0.9285714285714286,
+      "accepted_accuracy_wilson_95_iid_assumption": [
+        0.8099057319884169,
+        0.9754095901266941
+      ],
+      "accuracy_without_gate": 0.9285714285714286
+    },
+    "scale+10%": {
+      "n": 42,
+      "accepted": 31,
+      "review": 11,
+      "coverage": 0.7380952380952381,
+      "correct_accepted": 13,
+      "wrong_accepted": 18,
+      "accepted_accuracy": 0.41935483870967744,
+      "accepted_accuracy_wilson_95_iid_assumption": [
+        0.2641554306731223,
+        0.5923373750463029
+      ],
+      "accuracy_without_gate": 0.5238095238095238
+    },
+    "scale+25%": {
+      "n": 42,
+      "accepted": 14,
+      "review": 28,
+      "coverage": 0.3333333333333333,
+      "correct_accepted": 0,
+      "wrong_accepted": 14,
+      "accepted_accuracy": 0.0,
+      "accepted_accuracy_wilson_95_iid_assumption": [
+        1.3877787807814457e-17,
+        0.2153108027376358
+      ],
+      "accuracy_without_gate": 0.3333333333333333
+    }
+  }
+}

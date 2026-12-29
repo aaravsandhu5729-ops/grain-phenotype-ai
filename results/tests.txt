@@ -1,0 +1,13 @@
+test_checksum_fail_closed (test_benchmark.BenchmarkTests.test_checksum_fail_closed) ... ok
+test_dataset (test_benchmark.BenchmarkTests.test_dataset) ... ok
+test_end_to_end_and_reproducibility (test_benchmark.BenchmarkTests.test_end_to_end_and_reproducibility) ... ok
+test_gate_fail_closed (test_benchmark.BenchmarkTests.test_gate_fail_closed) ... ok
+test_scaling_preserves_compactness (test_benchmark.BenchmarkTests.test_scaling_preserves_compactness) ... ok
+test_split_complete_disjoint_stratified (test_benchmark.BenchmarkTests.test_split_complete_disjoint_stratified) ... ok
+test_validation_rejects_missing_and_inconsistent (test_benchmark.BenchmarkTests.test_validation_rejects_missing_and_inconsistent) ... ok
+test_wilson (test_benchmark.BenchmarkTests.test_wilson) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.139s
+
+OK

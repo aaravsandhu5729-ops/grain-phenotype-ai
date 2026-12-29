@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="242" viewBox="0 0 960 242">
+<rect width="960" height="242" rx="18" fill="#0b1425"/>
+<g font-family="Arial,sans-serif" fill="#e6edf7">
+<text x="32" y="39" font-size="22" font-weight="bold">A frozen evaluation protocol</text>
+<rect x="32" y="67" width="180" height="104" rx="10" fill="#26364c"/>
+<text x="48" y="94" font-size="16" font-weight="bold">UCI Seeds</text><text x="48" y="119" font-size="14">210 kernels</text><text x="48" y="142" font-size="14">SHA-256 + schema</text>
+<path d="M212 120 H248 M238 110 L248 120 L238 130" fill="none" stroke="#a9b6c6" stroke-width="3"/>
+<rect x="253" y="67" width="185" height="104" rx="10" fill="#164b4b"/>
+<text x="269" y="94" font-size="16" font-weight="bold">Train · 126</text><text x="269" y="119" font-size="14">Fit 3 models</text><text x="269" y="142" font-size="14">Fit scaling/centroids</text>
+<path d="M438 120 H474 M464 110 L474 120 L464 130" fill="none" stroke="#a9b6c6" stroke-width="3"/>
+<rect x="479" y="67" width="200" height="104" rx="10" fill="#30446a"/>
+<text x="495" y="94" font-size="16" font-weight="bold">Calibration · 42</text><text x="495" y="119" font-size="14">Select model</text><text x="495" y="142" font-size="14">Freeze review gate</text>
+<path d="M679 120 H715 M705 110 L715 120 L705 130" fill="none" stroke="#a9b6c6" stroke-width="3"/>
+<rect x="720" y="67" width="208" height="104" rx="10" fill="#584366"/>
+<text x="736" y="94" font-size="16" font-weight="bold">Held-out test · 42</text><text x="736" y="119" font-size="14">Compare + stress</text><text x="736" y="142" font-size="14">Audit wrong accepts</text>
+<text x="32" y="207" font-size="14" fill="#a9b6c6">No train/test row reuse · No test-driven threshold tuning · Synthetic perturbations only</text>
+</g></svg>

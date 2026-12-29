@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530">
+<rect width="960" height="530" rx="20" fill="#0b1425"/>
+<g font-family="Arial,sans-serif" fill="#e6edf7">
+<text x="48" y="48" font-size="28" font-weight="bold">Grain phenotype | classifier audit</text>
+<text x="48" y="77" font-size="15" fill="#9aa9bf">UCI Seeds · 42 held-out kernels · feature-derived benchmark, not a deployed sorter</text>
+<text x="48" y="122" font-size="17" font-weight="bold">Frozen test accuracy (no review gate)</text>
+<text x="48" y="159" font-size="15">centroid</text>
+<rect x="253" y="142" width="520" height="22" rx="5" fill="#26364c"/>
+<rect x="253" y="142" width="495.24" height="22" rx="5" fill="#3dd9bd"/>
+<text x="786" y="159" font-size="15">95.2%</text>
+<text x="48" y="196" font-size="15">logistic</text>
+<rect x="253" y="179" width="520" height="22" rx="5" fill="#26364c"/>
+<rect x="253" y="179" width="507.62" height="22" rx="5" fill="#79a8ff"/>
+<text x="786" y="196" font-size="15">97.6%</text>
+<text x="48" y="233" font-size="15">forest</text>
+<rect x="253" y="216" width="520" height="22" rx="5" fill="#26364c"/>
+<rect x="253" y="216" width="482.86" height="22" rx="5" fill="#bcb3ff"/>
+<text x="786" y="233" font-size="15">92.9%</text>
+<text x="48" y="288" font-size="17" font-weight="bold">Review gate coverage under synthetic scale perturbation</text>
+<text x="48" y="325" font-size="15">original</text>
+<rect x="253" y="308" width="520" height="22" rx="5" fill="#26364c"/>
+<rect x="253" y="308" width="520.00" height="22" rx="5" fill="#ffbf78"/>
+<text x="786" y="325" font-size="15">100.0%</text>
+<text x="255" y="345" font-size="11" fill="#a9b6c6">3 wrong accepted; 0 routed to review</text>
+<text x="48" y="367" font-size="15">scale+10%</text>
+<rect x="253" y="350" width="520" height="22" rx="5" fill="#26364c"/>
+<rect x="253" y="350" width="383.81" height="22" rx="5" fill="#ffbf78"/>
+<text x="786" y="367" font-size="15">73.8%</text>
+<text x="255" y="387" font-size="11" fill="#a9b6c6">18 wrong accepted; 11 routed to review</text>
+<text x="48" y="409" font-size="15">scale+25%</text>
+<rect x="253" y="392" width="520" height="22" rx="5" fill="#26364c"/>
+<rect x="253" y="392" width="173.33" height="22" rx="5" fill="#ffbf78"/>
+<text x="786" y="409" font-size="15">33.3%</text>
+<text x="255" y="429" font-size="11" fill="#a9b6c6">14 wrong accepted; 28 routed to review</text>
+<text x="48" y="503" font-size="12" fill="#9aa9bf">Calibration-only threshold · independent site/lot robustness NOT evaluated · no clinical or operational claim</text>
+</g></svg>
